@@ -4,12 +4,14 @@ I'm Season,welcome to my space.
 - 🌱 I’m currently learning Front-end.
 - 📫 How to reach me: QQ-2424460304
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seasonHL&layout=compact&hide=html,css)](https://github.com/anuraghazra/github-readme-stats)
-
-<!--
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=seasonHL)](https://github.com/anuraghazra/github-readme-stats)
--->
-
+<picture>
+  <source
+    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=seasonHL&langs_count=4&theme=dark_github"
+    media="(prefers-color-scheme: dark)"
+  />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=seasonHL&langs_count=4&theme=light_github" alt="Top Langs" />
+</picture>
+  
 <!--
 **seasonHL/seasonHL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
